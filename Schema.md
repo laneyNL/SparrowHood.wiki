@@ -15,8 +15,8 @@
 | `updated_at`      | datetime  | not null                  |
 
 * index and uniqueness constraint on `username` and `session_token`
-* user has one portfolio
-* user has many watchlists
+* `has_many portfolio assets`
+* `has_many watchlists`
 
 ***
 ## `assets`
@@ -32,9 +32,11 @@
 | `updated_at`    | datetime  | not null                  |
 
 * index and uniqueness constraint on `name` and `symbol`
+* `has_ portfolio assets`
+* `has_many watchlists assets`
 
 ***
-## `portfolio`
+## `portfolio_assets`
 
 | Column Name         | Data Type | Details                        |
 |---------------------|-----------|--------------------------------|
@@ -48,9 +50,9 @@
 | `updated_at`        | datetime  | not null                       |
 
 * index on `asset_id` and `owner_id`
-* belongs to `owner_id`
+* `belongs_to owner`
 * `owner_id` references `users`
-* has many `asset_id`
+* `belongs_to assets`
 * `asset_id` references `assets`
 
 ***
@@ -65,8 +67,9 @@
 | `updated_at`      | datetime  | not null                       |
 
 * index on `user_id`
-* belongs to `user_id`
+* `belongs_to user_id`
 * `user_id` references `users`
+* `has_many watchlist assets`
 
 ***
 ## `watchlist_assets`
@@ -80,7 +83,7 @@
 | `updated_at`   | datetime  | not null                       |
 
 * index on `watchlist_id` and `asset_id`
-* belongs to `watchlist_id`
+* `belongs_to watchlist`
 * `watchlist_id` references `watchlist`
-* has many `asset_id`
+* `belongs_to asset`
 * `asset_id` references `assets`
