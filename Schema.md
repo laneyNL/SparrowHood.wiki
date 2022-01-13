@@ -50,7 +50,7 @@
 * index on `asset_id` and `owner_id`
 * belongs to `owner_id`
 * `owner_id` references `users`
-* has_many `asset_id`
+* has many `asset_id`
 * `asset_id` references `assets`
 
 ***
