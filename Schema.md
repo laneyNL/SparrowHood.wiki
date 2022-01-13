@@ -1,6 +1,5 @@
 # Database Schema (Postgres)
 
-***
 ## `users`
 
 | Column Name       | Data Type | Details                   |
@@ -19,7 +18,6 @@
 * `has_many portfolio assets`
 * `has_many watchlists`
 
-***
 ## `assets`
 
 | Column Name     | Data Type | Details                   |
@@ -36,7 +34,6 @@
 * `has_many portfolio assets`
 * `has_many watchlists assets`
 
-***
 ## `portfolio_assets`
 
 | Column Name         | Data Type | Details                        |
@@ -56,7 +53,6 @@
 * `belongs_to assets`
 * `asset_id` references `assets`
 
-***
 ## `watchlist`
 
 | Column Name       | Data Type | Details                        |
@@ -72,7 +68,6 @@
 * `user_id` references `users`
 * `has_many watchlist assets`
 
-***
 ## `watchlist_assets`
 
 | Column Name    | Data Type | Details                        |
