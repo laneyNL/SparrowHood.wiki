@@ -1,7 +1,7 @@
 # Database Schema (Postgres)
 
 ***
-## Users
+## `users`
 
 ***
 | Column Name     | Data Type | Details                   |
@@ -14,3 +14,25 @@
 | `updated_at`      | datetime  | not null                  |
 
 
+***
+## `assets`
+
+***
+
+
+***
+## `portfolio`
+
+***
+
+
+***
+## `watchlist`
+
+***
+
+
+***
+## `watchlist_assets`
+
+***
