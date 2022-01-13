@@ -13,6 +13,7 @@
 | `session_token`   | string    | indexed, unique, not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+| `buying_power`    | float     | not null                  |
 
 * index and uniqueness constraint on `username` and `session_token`
 * `has_many portfolio assets`
