@@ -1,7 +1,6 @@
 # MVP List
 
-***
-SparrowHood is a clone of Robinhood. It is a finance application that allows users to purchase, sell, and watching stocks and cryptocurrency.
+SparrowHood is a clone of Robinhood. It is a finance application that allows users to purchase, sell, and watch stocks and cryptocurrency.
 
 ## 1. Host on Heroku (01/21/22, 1 day)
 * Upload website to Heroku for hosting.
