@@ -41,7 +41,7 @@
 | `id`                | integer   | primary key, not null          |
 | `asset_id`          | integer   | indexed, foreign key, not null |
 | `owner_id`          | integer   | indexed, foreign key, not null |
-| `transaction_type`  | boolean   | not null                       |
+| `is_purchase`       | boolean   | not null                       |
 | `quantity`          | float     | not null                       |
 | `transaction_price` | float     | not null                       |
 | `created_at`        | datetime  | not null                       |
