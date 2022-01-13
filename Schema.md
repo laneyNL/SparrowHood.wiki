@@ -32,7 +32,7 @@
 | `updated_at`    | datetime  | not null                  |
 
 * index and uniqueness constraint on `name` and `symbol`
-* `has_ portfolio assets`
+* `has_many portfolio assets`
 * `has_many watchlists assets`
 
 ***
