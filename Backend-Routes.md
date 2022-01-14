@@ -11,7 +11,6 @@
 * `GET /api/users/:id/watchlist` - return all watchlists for specific user
 
 ### `assets`
-* `GET /api/assets` - returns all assets
 * `GET /api/assets/:id` - return specific asset data
 
 ### `portfolio_transactions`
