@@ -15,7 +15,7 @@
 | `buying_power`    | float     | not null                  |
 
 * index and uniqueness constraint on `username` and `session_token`
-* `has_many portfolio assets`
+* `has_many portfolio transactions`
 * `has_many watchlists`
 
 ## `assets`
@@ -31,10 +31,10 @@
 | `updated_at`    | datetime  | not null                  |
 
 * index and uniqueness constraint on `name` and `symbol`
-* `has_many portfolio assets`
+* `has_many portfolio transactions`
 * `has_many watchlists assets`
 
-## `portfolio_assets`
+## `portfolio_transactions`
 
 | Column Name         | Data Type | Details                        |
 |---------------------|-----------|--------------------------------|
