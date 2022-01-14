@@ -26,3 +26,7 @@
 ### `watchlist_assets`
 * `POST /api/watchlist_assets` - add to watchlist
 * `DELETE /api/watchlist_assets` - delete from watchlist
+
+### `session`
+* `POST /api/session` - log user in
+* `DELETE /api/session` - log user out
