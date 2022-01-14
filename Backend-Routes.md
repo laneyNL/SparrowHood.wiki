@@ -8,15 +8,15 @@
 ###  `users`
 * `GET /api/users/:id` - returns specific user data
 * `POST /api/users` - create new user
-* `GET /api/users/:id/portfolio_assets` - return all portfolio assets for specific user
+* `GET /api/users/:id/portfolio_transactions` - return all portfolio transactions for specific user
 * `GET /api/users/:id/watchlist` - return all watchlists for specific user
 
 ### `assets`
 * `GET /api/assets` - returns all assets
 * `GET /api/assets/:id` - return specific asset data
 
-### `portfolio_assets`
-* `POST /api/portfolio_assets` - create new portfolio asset
+### `portfolio_transactions`
+* `POST /api/portfolio_transactions` - create new portfolio transactions
 
 ### `watchlist`
 * `GET /api/watchlist/:id` - return specific watchlist
