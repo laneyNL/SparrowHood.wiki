@@ -30,11 +30,11 @@ Sample State
         current_price: 88.14
       }
     }
-    portfolio_assets: {
+    portfolio_transactions: {
       57: {
         id: 57,
         asset_id: 77,
-        ownner_id: 133,
+        owner_id: 133,
         is_purchase: true,
         quantity: 1.5,
         transaction_price: 167.11
@@ -59,7 +59,7 @@ Sample State
   }
   errors: {
     login: ['Username or password is incorrect'],
-    assetForm: ['Insufficent funds']
+    assetForm: ['Insufficient funds']
   }
   session: { currentUserId: 133 }
 }
