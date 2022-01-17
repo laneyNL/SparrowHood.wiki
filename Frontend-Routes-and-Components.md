@@ -2,8 +2,8 @@ Frontend Routes and Components
 
 ***
 * `/`
- * `Welcome Page`
+  * `Welcome Page`
 * `/signup`
- * `SessionForm`
+  * `SessionForm`
 * `/signup/login`
- * SessionForm
+  * SessionForm
