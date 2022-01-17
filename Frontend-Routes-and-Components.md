@@ -2,8 +2,13 @@ Frontend Routes and Components
 
 ***
 * `/`
-  * `Welcome Page`
+  * `UserShow`
 * `/signup`
   * `SessionForm`
 * `/signup/login`
-  * SessionForm
+  * `SessionForm`
+* `/stocks/:assetSymbol`
+  * `AssetShow`
+  * `AssetForm`
+* `/lists/:listId/`
+  * `watchlistShow`
