@@ -2,13 +2,20 @@ Frontend Routes and Components
 
 ***
 * `/`
-  * `UserShow`
+  * `Splash`
 * `/signup`
   * `SessionForm`
-* `/signup/login`
+* `/login`
   * `SessionForm`
+* `/portfolio`
+  * `PortfolioIndex`
+    * `PortfolioIndexItem`
+  * `BuyingPowerForm`
+  * `WatchlistIndex`
+    * `WatchlistIndexItem`
 * `/stocks/:assetSymbol`
   * `AssetShow`
   * `AssetForm`
 * `/lists/:listId/`
-  * `watchlistShow`
+  * `WatchlistIndex`
+    * `WatchlistIndexItem`
