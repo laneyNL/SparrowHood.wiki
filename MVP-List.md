@@ -8,8 +8,8 @@ SparrowHood is a clone of Robinhood. It is a finance application that allows use
 ## 2. User Authentication (01/24/22, 1 day)
 * Allow users to sign up for accounts.
 * Enable logging in and out.
-* Restriction use of website without logging in.
-* Create a demo login in visitors to use.
+* Restricted use of website without logging in.
+* Visitors can explore the site via a Demo Login.
 
 ## 3. Dashboard/Portfolio (1/25/22, 2 days)
 * Display graph of investment performance over time.
@@ -23,8 +23,10 @@ SparrowHood is a clone of Robinhood. It is a finance application that allows use
 
 ## 5. Watchlist (1/31/22, 2 days)
 * Allow user to make multiple watchlists to monitor different assets.
-* Display stock/cryptocurrency that currently being watched by the user.
 * Enable sort by symbol, price, or % change.
+* Allow users to add and delete assets to watchlist.
+* Display stock/cryptocurrency that is currently being watched by the user.
+* Allow watchlist names to be updated.
 
 ## 6. Asset/Stock Search (2/2/22, 2 days)
 * Search bar with autofill for users to browse assets.
