@@ -3,21 +3,21 @@
 # HTML
 * `GET /` - StaticPagesController#root
 
-# API
+# API Endpoints
 ###  `users`
-* `GET /api/users/:id` - returns specific user data
+* `GET /api/users/:user_id` - returns specific user data
 * `POST /api/users` - create new user
-* `GET /api/users/:id/portfolio_transactions` - return all portfolio transactions for specific user
-* `GET /api/users/:id/watchlist` - return all watchlists for specific user
+* `GET /api/users/:user_id/portfolio_transactions` - return all portfolio transactions for specific user
+* `GET /api/users/:watchlist_id/watchlist` - return all watchlists for specific user
 
 ### `assets`
-* `GET /api/assets/:id` - return specific asset data
+* `GET /api/assets/:asset_id` - return specific asset data
 
 ### `portfolio_transactions`
 * `POST /api/portfolio_transactions` - create new portfolio transactions
 
 ### `watchlist`
-* `GET /api/watchlist/:id` - return specific watchlist
+* `GET /api/watchlist/:watchlist_id` - return specific watchlist
 * `POST /api/watchlist` - create new watchlist
 * `DELETE /api/watchlist` - delete watchlist
 
