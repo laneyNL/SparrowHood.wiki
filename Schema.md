@@ -14,8 +14,8 @@
 | `updated_at`      | datetime  | not null                  |
 | `buying_power`    | float     | not null                  |
 
-* index and uniqueness constraint on `username` and `session_token`
-* `has_many portfolio transactions`
+* index on `username` and `session_token`
+* `has_many portfolio_transactions`
 * `has_many watchlists`
 
 ## `assets`
@@ -30,9 +30,9 @@
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
-* index and uniqueness constraint on `name` and `symbol`
-* `has_many portfolio transactions`
-* `has_many watchlists assets`
+* index on `name` and `symbol`
+* `has_many portfolio_transactions`
+* `has_many watchlists_assets`
 
 ## `portfolio_transactions`
 
@@ -66,7 +66,7 @@
 * index on `user_id`
 * `belongs_to user_id`
 * `user_id` references `users`
-* `has_many watchlist assets`
+* `has_many watchlist_assets`
 
 ## `watchlist_assets`
 
