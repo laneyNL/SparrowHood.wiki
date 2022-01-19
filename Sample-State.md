@@ -26,30 +26,30 @@ Sample State
       71: {
         name: 'Pear',
         symbol: 'PER',
-        is_stock: true,
-        current_price: 88.14
+        isStock: true,
+        currentPrice: 88.14
       }
     }
-    portfolio_transactions: {
+    portfolioTransactions: {
       57: {
         id: 57,
-        asset_id: 77,
-        owner_id: 133,
-        is_purchase: true,
+        assetId: 77,
+        ownerId: 133,
+        isPurchase: true,
         quantity: 1.5,
-        transaction_price: 167.11
+        transactionPrice: 167.11
       }
     }
     watchlist: {
       82: {
-        user_id: 133,
+        userId: 133,
         name: 'Cryptos Watchlist',
       }
     }
-    watchlist_assets: {
+    watchlistAssets: {
       99: {
-        watchlist_id: 82,
-        asset_id: 71,
+        watchlistId: 82,
+        assetId: 71,
       }
     }
   },
