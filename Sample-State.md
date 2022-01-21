@@ -61,7 +61,7 @@ Sample State
     login: ['Username or password is incorrect'],
     assetForm: ['Insufficient funds']
   },
-  session: { currentUserId: 133 }
+  session: { id: 133 }
 }
 
 
