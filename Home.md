@@ -1,6 +1,6 @@
 Welcome to the SparrowHood wiki!
 <br>
-[Live Link](#)
+[Live Link](https://sparrowhood.herokuapp.com/)
 
 # SparrowHood Design Documents
 
