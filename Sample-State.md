@@ -56,7 +56,7 @@ Sample State
           averagePrice: 120.53
         }
       }
-    }
+    },
     watchlist: {
       82: {
         id: 82
@@ -70,21 +70,15 @@ Sample State
           }
         ]
       }
+    },
+    search: {
+      DI: [
+        {
+          symbol: 'DIS',
+          name: 'The Walt Disney Company'
+        }
+      ]
     }
-    watchlistAssets: {
-      99: {
-        watchlistId: 82,
-        assetId: 71,
-      }
-    }
-  },
-  search: {
-    DI: [
-      {
-        symbol: 'DIS',
-        name: 'The Walt Disney Company'
-      }
-    ]
   },
   ui: {
     modal: true/false
